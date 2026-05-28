@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:'Montserrat', Verdana, Geneva, Tahoma, sans-serif;
+    background: #293f34;
+    color: #e8fff1;
+    line-height: 1.8;
+}
+
+header {
+    position: relative;
+    background: linear-gradient(135deg, #2d6851, #3b8063);
+    padding: 100px 20px 80px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    color: #d8ffe8;
+}
+
+header p {
+    max-width: 900px;
+    margin: auto;
+    color: #c7f5d6;
+    font-size: 1.1rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px;
+    background: #18241e;
+    border-bottom: 1px solid #2f4a3d;
+}
+
+nav a {
+    color: #7ef0aa;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.section {
+    background: #48725c;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    border: 1px solid #2f4a3d;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.section img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 35px;
+}
+
+.content h2 {
+    margin-bottom: 18px;
+    color: #d8ffe8;
+    font-size: 2rem;
+}
+
+.content p {
+    margin-bottom: 20px;
+}
+
+.info-box {
+    background: #203328;
+    border-left: 5px solid #62d68d;
+    padding: 18px;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+ul {
+    padding-left: 25px;
+    margin-top: 15px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    height: 220px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+.back {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    text-decoration: none;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.25),
+        rgba(255,255,255,0.08)
+    );
+
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.25);
+
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.back:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: linear-gradient(135deg, #ffffff, #7ef0aa);
+    color: #145c2f;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #0d1511;
+    color: #8fb39c;
+    border-top: 1px solid #24392d;
+}
